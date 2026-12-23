@@ -1,60 +1,38 @@
-# Hi there, I'm Abdelmalek (malik111110) 👋
+# Abdelmalek Ghertil
 
-### 🛡️ Full-Stack Engineer & Cybersecurity Specialist
-**6+ Years of Engineering Excellence | M.Sc. in Cybersecurity | DevSecOps & AI**
+**Security Engineer · AI Systems Engineer · Co-founder of Atlas Technology · Oran, Algeria**
 
-I am a **Full-Stack Engineer with over 6 years of experience** in building scalable, high-performance applications. Currently pursuing my **Master’s Degree in Cybersecurity**, I specialize in bridging the gap between advanced software architecture and proactive defense. My work focuses on **security by design**, **AI orchestration**, and **low-level cryptographic performance**.
+I build security tools, local AI systems, and software for industrial operations. My work spans software supply chain security, credential isolation for coding agents, and distributed systems.
 
----
+[LinkedIn](https://www.linkedin.com/in/abdelmalek-ghertil-9a8207213) · [Email](mailto:ghertilabdelmalek@outlook.fr) · [Atlas Technology](https://atlas-technology-dz.com/)
 
-### 🛠️ Technical Arsenal
+## Security engineering
 
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| **Security & Ops** | ![Wasm](https://img.shields.io/badge/-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Snyk](https://img.shields.io/badge/-Snyk-700321?style=flat-square&logo=snyk&logoColor=white) ![Trivy](https://img.shields.io/badge/-Trivy-2496ED?style=flat-square&logo=aquasecurity&logoColor=white) |
-| **AI & ML** | ![LLM](https://img.shields.io/badge/-LLMs-FF6F00?style=flat-square&logo=openai&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Web & Real-time** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
+- **PatchFlow CLI** *(Go)* scans code, dependencies, and secrets locally. It compares findings against a baseline and exports SARIF for code review. [Repository](https://github.com/Patchflow-security/patchflow-cli) · [Demo](https://github.com/Patchflow-security/patchflow-cli/blob/main/docs/launch/DEMO.md)
+- **Keyrun** *(Rust)* is a local credential vault and broker for AI coding agents. It uses stored credentials to perform approved operations on an agent’s behalf. [Repository](https://github.com/malik111110/key-RUN) · [Architecture](https://github.com/malik111110/key-RUN/blob/main/docs/architecture.md) · [Threat model](https://github.com/malik111110/key-RUN/blob/main/docs/threat-model.md)
+- **PatchFlow Image Scanner** *(Go · OCI)* traces packages to container image layers, matches vulnerabilities, compares builds, and generates CycloneDX SBOMs. [Repository](https://github.com/malik111110/patchflow-is-cli)
 
----
+## Security research
 
-## 🌟 Key Projects
+- **ObsidianMesh** *(Private · Go)* is a research platform for studying defensive telemetry and validating detection and mitigation in controlled lab environments.
+- **Auto Scan LLM** *(Private · Python · Llama 3.1)* combines network scan observations with infrastructure context to produce structured vulnerability assessments and remediation recommendations for analyst review. [Hugging Face model card](https://huggingface.co/GhertilAbdelmalek10/Llama-3.1-Scan-Expert)
 
+## AI infrastructure & systems
 
-### 🧠 [Auto Scan LLM: Context-Aware Vulnerability Scanning](https://github.com/malik111110/Auto-Scan-LLM)
-An AI-powered security auditor that combines **Nmap** precision with **Llama-3.1** analytical depth.
-* **Enterprise Intelligence:** Integrated **Qdrant Vector DB** to provide infrastructure-specific context (compliance, criticality, business impact).
-* **Risk Quantification:** Automatically calculates potential financial loss and downtime for detected vulnerabilities.
-* **Modern UI:** Built an interactive **TUI (Terminal User Interface)** with Textual for real-time scan monitoring.
-* **Compliance Ready:** Native alerts for PCI-DSS, GDPR, and ISO 27001 scopes.
+- **execve** *(Go · TypeScript)* is a local-first coding agent for VS Code with a Go runtime, local model integration, tool traces, and diff review. [Repository](https://github.com/malik111110/execve)
+- **Gravity Stream** *(Rust · Tokio · Hyper)* is an asynchronous WebSocket infrastructure prototype for AI agent communication, with session tracking and room-based message routing. [Repository](https://github.com/malik111110/Gravity-Stream)
+- **Interactive OpenSSL VM** *(Rust · WebAssembly)* is an educational stack machine and compiler with a custom instruction language and a WebAssembly interface for exploring how cryptographic operations execute. [Repository](https://github.com/malik111110/Interactive-OpenSSL-VM)
 
-### 🔐 [RSA vs ECC: Cryptographic Analysis](https://github.com/malik111110/ECC-ElGammal-vs-RSA-.git)
-An interactive implementation of fundamental public-key protocols.
-* **Hybrid Architecture:** Core logic in **ANSI C** compiled to **WebAssembly** for near-native browser performance.
-* **Deep Dive:** Features real-time visualization of Elliptic Curves and side-by-side performance benchmarking of encryption cycles.
+## Enterprise products
 
-### 🤖 [Monk-AI (TraeDevMate)](https://github.com/malik111110/Monk-AI.git)
-A multi-agent AI ecosystem acting as an autonomous developer mentor.
-* **Smart Orchestration:** Agents specialized in automated PR reviews, test case generation, and documentation.
-* **Applied Security:** Integrated **Auto-Threat Modeling** to identify architectural flaws during the coding phase.
+- **Carbo Brain** supports industrial and maritime carbon management with traceable emissions data. [Product](https://atlas-technology-dz.com/solutions/carbo-brain)
+- **Quick KYC** brings together identity verification, document OCR, and auditable human review. [Architecture](https://github.com/malik111110/Quick-KYC-DOCS/blob/main/developer-docs/architecture.md)
+- **Atlas Plants** is an industrial intelligence concept that connects production, downtime, and energy data. [Product](https://atlas-technology-dz.com/solutions/atlas-plants)
 
-### 📡 [Real-Time IoT Monitoring Dashboard](https://github.com/malik111110/IoTchannels.git)
-Live telemetry dashboard for monitoring decentralized sensor networks.
-* **Performance:** Leveraged **WebSockets** for sub-second data updates from motion and temperature sensors.
-* **Responsive UX:** Fully responsive interface built with React and interactive charting for historical trends.
+## Earlier projects
 
-### 🎓 [Adaptive Learning & Dropout Prediction](https://github.com/malik111110/Adaptative-course.git)
-AI-driven EdTech solution to optimize student retention.
-* **Predictive Analytics:** Implemented **Random Forest** classifiers to identify dropout risks.
-* **Recommendation Engine:** A hybrid filtering system tailoring course content to individual learning styles.
-
----
-
----
-
-## 🤝 Let's Connect
-- 📧 **Email:** [ghertilabdelmalek@outlook.fr](mailto:ghertilabdelmalek@outlook.fr)
-- 🔗 **LinkedIn:** [Abdelmalek Ghertil](https://www.linkedin.com/in/abdelmalek-ghertil-9a8207213)
-- 💼 **Professional Services:** Available for **Security Audits**, **Full-Stack MVP Development**, and **AI Integration Strategy**.
-
-> **"Innovation is nothing without security; I build for both."**
+- **IoTchannels** uses Go goroutines to generate sensor events and streams telemetry to a React dashboard over WebSockets. [Repository](https://github.com/malik111110/IoTchannels)
+- **Student Bot** brings course schedules, faculty information, and announcements to Telegram using FastAPI. [Repository](https://github.com/malik111110/student-bot)
+- **Monk-AI (TraeDevMate)** explores multi-agent assistance for pull request review, test generation, and documentation. [Repository](https://github.com/malik111110/Monk-AI)
+- **RSA and elliptic-curve demos** visualize public-key cryptography in the browser using C, WebAssembly, and React. [Repository](https://github.com/malik111110/ECC-ElGammal-vs-RSA-)
+- **Adaptive Learning & Dropout Prediction** explores student retention with a Random Forest classifier and course recommendations. [Repository](https://github.com/malik111110/Adaptative-course)
